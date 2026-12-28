@@ -390,3 +390,10 @@ body {
     align-items: stretch;
   }
 }
+.task-search { display: grid; gap: .5rem; margin: 1rem 0; }
+.task-due { font-size: .85rem; margin: .4rem 0; }
+.task-due.overdue { color: #ff9a87; font-weight: bold; }
+.edit-task { margin-top: .5rem; }
+#storageStatus:empty { display: none; }
+.composer { grid-template-columns: repeat(auto-fit,minmax(140px,1fr)); }
+@media (max-width: 640px) { .composer { grid-template-columns: 1fr; } }

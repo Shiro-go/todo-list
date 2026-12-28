@@ -36,9 +36,18 @@ No frameworks. No backend. Just clean frontend logic and local persistence.
 
   * Uses **localStorage**
   * Tasks persist after refresh
-  * Works perfectly on GitHub Pages
+  * Designed for GitHub Pages
 
 ---
+
+## Added features
+
+- Edit task titles, descriptions and deadlines.
+- Optional due dates, overdue indicators and deadline sorting.
+- Search tasks without losing state filters.
+- Export a JSON backup (import is not implemented).
+- Confirmation before bulk deletion; storage failure feedback.
+- Existing local tasks remain compatible.
 
 ## 🎨 UI
 
@@ -77,9 +86,8 @@ Hosted with GitHub Pages:
 
 ## 🛠️ Future Improvements
 
-* Edit tasks
+* Import backups
 * Drag & drop reordering
-* Due dates / deadlines
 * Dark/light theme toggle
 
 ---

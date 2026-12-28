@@ -52,6 +52,7 @@
         <form class="composer" id="taskForm">
           <input class="input" id="taskTitle" type="text" maxlength="80" placeholder="Task title" required />
           <input class="input" id="taskDescription" type="text" maxlength="180" placeholder="Task description" />
+          <input class="input" id="taskDue" type="date" aria-label="Due date (optional)" />
           <select class="select" id="taskState">
             <option value="not_done">Not done</option>
             <option value="in_progress">Currently doing</option>
@@ -60,14 +61,18 @@
           <button class="button" type="submit">Add task</button>
         </form>
 
+        <div class="task-search"><label for="taskSearch">Search tasks</label><input class="input" type="search" id="taskSearch" placeholder="Search title or description" /></div>
+        <p id="storageStatus" role="status"></p>
         <div class="toolbar">
           <div class="toolbar-left">
             <button class="ghost-btn active" type="button" data-sort="created">Sort: added order</button>
             <button class="ghost-btn" type="button" data-sort="state">Sort: state</button>
             <button class="ghost-btn" type="button" data-sort="title">Sort: title</button>
+            <button class="ghost-btn" type="button" data-sort="due">Sort: deadline</button>
           </div>
 
           <div class="toolbar-right">
+            <button class="ghost-btn" id="exportTasks" type="button">Export JSON</button>
             <button class="ghost-btn" id="clearFinishedBtn" type="button">Clear finished</button>
             <button class="ghost-btn" id="clearAllBtn" type="button">Clear all</button>
           </div>
